@@ -1,15 +1,13 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'"><title>開発の進行状況｜HOMEOSTASIS SECURITY</title><link rel="stylesheet" href="styles.css"></head><body><main><nav class="nav" aria-label="閲覧ページ"><a href="index.html">総合入口</a><a href="system/index.html">新版の表示構造</a></nav><section class="document"><h1>開発の進行状況</h1>
 <!-- HS_PUBLIC_HOURLY_START -->
 <h2>いま進めていること</h2>
-<p class="review-time">最終確認：<time datetime="2026-12-05T13:00:05Z">2026年12月5日 22:00（日本時間）</time></p>
-<h3>観測資料：月末の在庫と年間の増減を分ける</h3>
-<p>食料の公開統計を見比べ、月末時点の在庫と、年間にどれだけ増減したかは別の数字だと確認しました。同じ月末を対象にした資料でも後から公表値が変わるため、判断に使った版をたどれるようにするのが次の確認です。</p>
-<h3>食料の物流：到着した分で不足を見直す</h3>
-<p>試験用の食料データでは、到着した分だけを在庫に入れ、輸送中の分を混ぜずに、不足と次の在庫を確かめました。実際の観測を使った循環に進むには、観測した数量がどの在庫に対応するかを確かめる必要があります。</p>
-<h3>判断支援：判断した時点の資料を区別する</h3>
-<p>資料を公表したことと、判断する人に届いたことは分けて扱います。資料の版は区別できることを確認しましたが、その人が判断前に資料を見られたかは、別の根拠で確かめる工程です。</p>
-<h3>報告記録：保存済みかを後から確かめる</h3>
-<p>応答が途切れても、保存された場合と、まだ保存されていない場合を、記録を読み直して区別できることを試験で確認しています。保存済みの版はそのまま残します。</p>
+<p class="review-time">最終確認：<time datetime="2026-12-06T01:01:53Z">2026年12月6日 10:01（日本時間）</time></p>
+<h3>食料の物流：拠点ごとの残量を次の計算に渡す</h3>
+<p>試験用の食料データで、拠点間の移送がない場合に、各拠点の残量を混ぜず次の消費計算へ渡す流れを確認しました。実際の観測を使う段階では、計算後に記録された在庫と次の観測が同じ拠点を指すかを確かめます。</p>
+<h3>判断支援：表示した数字の根拠をたどる</h3>
+<p>試験用の見本で、拠点別の残量や不足から、元の記録と資料の版にたどれるようにしました。時刻が分からない欄は理由を残し、その資料を判断前に実際に見られたかは別の根拠で確かめます。</p>
+<h3>観測資料：計画と実績を分ける</h3>
+<p>食料の流通に関する公開資料を照らし合わせ、契約した量と実際の入荷量、販売予定日と販売開始日を別の記録として整理しました。次に確かめるのは、入荷後の販売と在庫を同じ記録で追えるかです。</p>
 <!-- HS_PUBLIC_HOURLY_END -->
 <!-- HS_PUBLIC_RESULTS_START -->
 <h2>検証結果</h2>
