@@ -1,13 +1,13 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'"><title>開発の進行状況｜HOMEOSTASIS SECURITY</title><link rel="stylesheet" href="styles.css"></head><body><main><nav class="nav" aria-label="閲覧ページ"><a href="index.html">総合入口</a><a href="system/index.html">新版の表示構造</a></nav><section class="document"><h1>開発の進行状況</h1>
 <!-- HS_PUBLIC_HOURLY_START -->
 <h2>いま進めていること</h2>
-<p class="review-time">最終確認：<time datetime="2026-12-06T01:01:53Z">2026年12月6日 10:01（日本時間）</time></p>
-<h3>食料の物流：拠点ごとの残量を次の計算に渡す</h3>
-<p>試験用の食料データで、拠点間の移送がない場合に、各拠点の残量を混ぜず次の消費計算へ渡す流れを確認しました。実際の観測を使う段階では、計算後に記録された在庫と次の観測が同じ拠点を指すかを確かめます。</p>
-<h3>判断支援：表示した数字の根拠をたどる</h3>
-<p>試験用の見本で、拠点別の残量や不足から、元の記録と資料の版にたどれるようにしました。時刻が分からない欄は理由を残し、その資料を判断前に実際に見られたかは別の根拠で確かめます。</p>
-<h3>観測資料：計画と実績を分ける</h3>
-<p>食料の流通に関する公開資料を照らし合わせ、契約した量と実際の入荷量、販売予定日と販売開始日を別の記録として整理しました。次に確かめるのは、入荷後の販売と在庫を同じ記録で追えるかです。</p>
+<p class="review-time">最終確認：<time datetime="2026-12-06T13:00:19Z">2026年12月6日 22:00（日本時間）</time></p>
+<h3>食料の流通：工場の受入から発送まで</h3>
+<p>試験用の記録で、原料の受入、精米の完了、袋詰めや発送を別々に扱う作業を進めています。次は、工場を出た荷物と店舗が受け取った荷物を、同じ荷口としてたどるのにどんな記録が必要かを確かめます。</p>
+<h3>判断支援：その時点で使えた資料</h3>
+<p>水量の観測と、貯水率の根拠になる資料を分けて、判断の締切までにどの資料がそろっていたかを確かめています。後から届いた訂正を、当時使えた情報と混同しないためです。</p>
+<h3>公開プレビュー：合成データの見本</h3>
+<p><a href="system/index.html?rev=2a71ce9#synthetic-results">新版の公開画面</a>に、架空の在庫記録と判断の根拠を見比べる見本を公開しました。実際の観測値ではなく、仕組みの説明用です。</p>
 <!-- HS_PUBLIC_HOURLY_END -->
 <!-- HS_PUBLIC_RESULTS_START -->
 <h2>検証結果</h2>
