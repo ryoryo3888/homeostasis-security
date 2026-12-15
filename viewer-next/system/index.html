@@ -5,16 +5,6 @@
 <body><header><a class="identity" href="../index.html"><b>HOMEOSTASIS SECURITY</b><span>地球規模・動的恒常性シミュレーション</span></a><div class="development-status">閲覧専用｜表示構造（未完成）</div></header>
 <div class="scope-note">表示切替だけの閲覧ページです。入力・送信・演算・世界更新は接続していません。一部機能には個別の試験記録がありますが、全体の完成を示すものではありません。地球状態の実観測・世界演算・アプリ本体の認証は未成立です。局所記録・実データはこの閲覧用構成へ含めません。参照画像の仮数値は表示しません。</div>
 <nav aria-label="本体の表示選択"><button type="button" data-layout="normal" aria-pressed="true">通常監視</button><button type="button" data-layout="emergency" aria-pressed="false">緊急判断</button><button type="button" data-layout="comparison" aria-pressed="false">3未来の比較</button><button type="button" data-layout="comparison-detail" aria-pressed="false">比較条件詳細</button><button type="button" data-layout="crisis" aria-pressed="false">世界俯瞰・危機</button><button type="button" data-layout="map" aria-pressed="false">世界地図メイン</button><button type="button" data-layout="globe" aria-pressed="false">地球儀メイン</button><button type="button" data-layout="report" aria-pressed="false">世界状況レポート</button><button type="button" data-layout="detail" aria-pressed="false">個別事象詳細</button></nav><main><section id="layout-stage" class="layout-stage"><div class="panel layout-heading"><h1 id="view-heading">通常監視</h1><p id="frame-context" class="quiet"></p><a class="composer-jump" href="#readonly-boundary">閲覧専用の説明へ</a><button id="swap-view" type="button">地図を主表示にする</button></div><div id="layout-columns"><div class="geographic-layout"><div id="globe" class="visual primary"><div class="wire-globe" aria-hidden="true"><i></i><i></i><i></i></div><strong>地球儀</strong><span>地理データ・国境は未取得</span><small id="globe-context"></small><small id="globe-scope"></small></div><div id="map" class="visual secondary"><div class="wire-map" aria-hidden="true"></div><strong>世界地図</strong><span>地理データ・国境は未取得</span><small id="map-context"></small><small id="map-scope"></small></div></div></div><p class="quiet">通常監視・地球儀メイン・緊急判断・3未来の比較・比較条件詳細・世界俯瞰／危機では、地球儀を主表示にすると、過去の衛星合成画像とデジタルツインの地理表示を切り替えられます。世界地図メインでは平面地図を同じ位置のまま切り替えられます。それ以外の地理表示は配置確認用の図形です。現在の観測や危険箇所は表示しません。同一基準世界の保証も未成立です。</p><p id="view-message" role="status"></p><a href="#ui-preview-20261215">新しい画面の見本を見る</a>　<a href="#synthetic-results">合成データの見本を見る</a>　<a href="../progress.html">公開範囲の機能進捗</a> </section>
-<section id="ui-preview-20261215" class="panel readonly-note" aria-labelledby="ui-preview-20261215-title">
-<h2 id="ui-preview-20261215-title">開発中の画面見本</h2>
-<p>合成データを使用した静止画です。画像内のボタンは操作できません。実際の観測値や将来予測ではありません。</p>
-<h3>3つの未来の比較</h3>
-<p>在庫がゼロと分かっている案と、記録がなく在庫が分からない案を区別します。</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1450 640" role="img" aria-label="17時の3案。選んだ案の在庫は0 kg、ほかの2案は記録なし"><image href="../assets/ui-preview-20261215/three-futures.webp" width="1450" height="640"></image></svg>
-<h3>質問と根拠の表示</h3>
-<p>質問への回答と、その根拠になった受領時刻を並べた見本です。</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1450 1013" role="img" aria-label="質問への回答と対象期間、根拠となる受領時刻を並べた見本"><image href="../assets/ui-preview-20261215/questions.webp" width="1450" height="1013"></image></svg>
-</section>
 <section id="synthetic-results" class="panel readonly-note" aria-labelledby="synthetic-results-title">
   <h2 id="synthetic-results-title">合成データで確かめた結果</h2>
   <p>研究用の架空データで行った検証の見本です。実際の在庫・観測結果ではありません。この画面で計算や操作は行いません。</p>
@@ -40,6 +30,17 @@
   </details>
 </section>
 <section id="readonly-boundary" class="panel readonly-note" aria-label="操作の境界"><h2>閲覧専用です</h2><p>分析依頼・正式判断・運用指示の入力、草案保存、送信確認、分岐実行、機器操作は提供しません。画面の切替や絞込みは表示選択だけです。</p></section></main>
+<section id="ui-preview-20261215" class="panel readonly-note" aria-labelledby="ui-preview-20261215-title">
+<h2 id="ui-preview-20261215-title">開発中の画面見本</h2>
+<p>合成データを使用した静止画です。画像内のボタンは操作できません。実際の観測値や将来予測ではありません。</p>
+<h3>3つの未来の比較</h3>
+<p>在庫がゼロと分かっている案と、記録がなく在庫が分からない案を区別します。</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1450 640" role="img" aria-label="17時の3案。選んだ案の在庫は0 kg、ほかの2案は記録なし"><image href="../assets/ui-preview-20261215/three-futures.webp" width="1450" height="640"></image></svg>
+<h3>質問と根拠の表示</h3>
+<p>質問への回答と、その根拠になった受領時刻を並べた見本です。</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1450 1013" role="img" aria-label="質問への回答と対象期間、根拠となる受領時刻を並べた見本"><image href="../assets/ui-preview-20261215/questions.webp" width="1450" height="1013"></image></svg>
+</section>
+
 
 
 <footer>画面の配置と表示を確認している制作途中の画面です。実観測の接続・時系列・危機分析・未来比較・詳細・レポート本文は未実装。画面の切替やチェックは世界状態を変更しません。noindexは認証ではありません。この表示はシステム本体の稼働や閲覧者の認証を証明しません。入力や内部APIは含めません。</footer></body></html>
